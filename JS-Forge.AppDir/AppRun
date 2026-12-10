@@ -50,9 +50,9 @@ variables() {
 
 	app_ver_major="1"
 	app_ver_minor="2"
-	app_ver_build="1"
+	app_ver_build="2"
 	app_ver_stage="beta"
-	app_ver_build_date="built on 2026-10-31"
+	app_ver_build_date="built on 12-09-2026"
 	probe_name="System"
 
 	gitengine_ext_loaded="0" # Only a loaded extension may expose GitEngine.

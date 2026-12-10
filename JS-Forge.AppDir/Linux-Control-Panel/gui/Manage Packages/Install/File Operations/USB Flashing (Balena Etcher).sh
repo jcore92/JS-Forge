@@ -20,7 +20,7 @@ jsf_require_all \
 
 
 etcher_repository="balena-io/etcher"
-etcher_asset_pattern='^balenaEtcher-linux-x64-.*\.zip$'
+etcher_asset_pattern='^Etcher-linux-x64-.*\.zip$'
 
 etcher_install_dir="$HOME/Downloads/balenaEtcher"
 etcher_download_dir="$etcher_install_dir/downloads"
@@ -38,7 +38,7 @@ etcher_find_executable() {
 
     candidate="$(find "$etcher_extract_dir" \
         -type f \
-        -name "balena-etcher" \
+        -name "etcher" \
         -print -quit 2>/dev/null)"
 
     [ -n "$candidate" ] || return 1
@@ -157,8 +157,8 @@ else
     unzip -q -o "$etcher_zip_path" -d "$etcher_extract_dir" 2>&1 || true
 
     etcher_binary="$(etcher_find_executable)" || {
-        echo "Error: could not locate balena-etcher after extraction." >&2
-        echo "Expected file: */balenaEtcher-linux-x64/balena-etcher" >&2
+        echo "Error: could not locate etcher after extraction." >&2
+        echo "Expected file: */balenaEtcher-linux-x64/etcher" >&2
         exit 1
     }
 
